@@ -1,7 +1,7 @@
 > **📘 交互式中文源码精讲站 · V1.0（Cobalt Blueprint）**
 >
 > - **在线阅读**：https://carljings.top/nanovllm/（6 大篇 · 16 章逐行精讲 · 9 台钴蓝铜版 SVG 交互仪器 · 21 文件行号源码浏览器 · 8 道 LLM Infra 手撕题）
-> - **双子星姊妹站（训练侧）**：[MiniMind 训练全链路学习手册](https://carljings.top/minimind/)（37 章 · 23 台仪器 · [carljings/minimind-site](https://github.com/carljings/minimind-site)）
+> - **双子星姊妹站（训练侧）**：[MiniMind 训练全链路学习手册](https://carljings.top/minimind/)（38 章 · 23 台仪器 · [carljings/minimind-site](https://github.com/carljings/minimind-site)） · [同类开源项目全景地图](https://carljings.top/minimind/#/read/c-07-6)
 > - **开源仓库**：https://github.com/carljings/nanovllm-site （MIT，基于 [`GeeeekExplorer/nano-vllm @ bb823b3`](https://github.com/GeeeekExplorer/nano-vllm) 扩展；原项目 21 个 Python 文件保持零改动）
 > - **本地构建**：`cd learning-site && npm ci && npm run build`（详见 [learning-site/DESIGN.md](learning-site/DESIGN.md) 与 [learning-site/DEPLOYMENT.md](learning-site/DEPLOYMENT.md)）
 >

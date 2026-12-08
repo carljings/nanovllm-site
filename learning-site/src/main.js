@@ -97,7 +97,7 @@ function twinStarBannerMarkup() {
       <p><strong>Nano-vLLM</strong> 专注<strong>推理引擎侧</strong>（1,450 行看透 PagedAttention、SHM IPC、TP 与 CUDA Graph）；姊妹站 <strong>MiniMind 学习手册</strong> 专注<strong>训练全链路</strong>（分词、Transformer、Pretrain、SFT、LoRA、DPO/GRPO/GSPO、FlashAttention 与 3D 并行，Apache-2.0 开源）。</p>
     </div>
     <div class="twinstar-meta">
-      <div><span>教程规模</span><strong>37 章 · ~303k 字</strong></div>
+      <div><span>教程规模</span><strong>38 章 · ~310k 字</strong></div>
       <div><span>交互仪器</span><strong>23 台 SVG</strong></div>
     </div>
     <div class="twinstar-actions">
@@ -175,6 +175,7 @@ root.innerHTML = `<div class="app-shell">
         <a href="${OSS_AUTHOR_URL}" target="_blank" rel="noopener noreferrer">@carljings</a>
         <a href="${UPSTREAM_REPO_URL}" target="_blank" rel="noopener noreferrer">上游 nano-vllm</a>
         <a href="${MINIMIND_SITE_URL}" target="_blank" rel="noopener noreferrer">MiniMind 训练站 ${icon('external')}</a>
+        <a href="${MINIMIND_SITE_URL}#/read/c-07-6" target="_blank" rel="noopener noreferrer">同类开源项目 ${icon('external')}</a>
         <a href="#/source">源码浏览器</a>
         <a href="https://carljings.top/nav/">carljings.top ${icon('external')}</a>
       </div>
