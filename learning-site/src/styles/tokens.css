@@ -1,0 +1,164 @@
+/* Nano-vLLM Twin-Star Editorial Design Tokens
+ * Cobalt Blueprint Paper (Light) & Deep Blueprint Slate (Dark)
+ * Companion monograph to MiniMind Learning Atlas (carljings.top/minimind/)
+ */
+
+:root,
+html[data-theme="light"] {
+  --bg: #f7f8fb;
+  --surface: #ffffff;
+  --surface-subtle: #eef1f7;
+  --surface-tint: #e4e9f2;
+  --ink: #141923;
+  --ink-soft: #283040;
+  --muted: #545f73;
+  --muted-soft: #758096;
+  --rule: #d5dce8;
+  --rule-strong: #bac4d6;
+
+  /* Cobalt Blueprint accents */
+  --accent: #1d4ed8;
+  --accent-hover: #1e40af;
+  --accent-soft: #e8efff;
+  --accent-border: #a6bff8;
+  --accent-ink: #ffffff;
+
+  --accent-warm: #b45309;
+  --accent-warm-soft: #fef3e2;
+  --accent-warm-border: #e8c48d;
+
+  --accent-ok: #047857;
+  --accent-ok-soft: #e6f4ef;
+  --accent-ok-border: #9ad1be;
+
+  --accent-plum: #6d28d9;
+  --accent-plum-soft: #f0ebfc;
+  --accent-plum-border: #c8b6f2;
+
+  /* Code surface */
+  --code-bg: #f1f4f9;
+  --code-head: #e6ebf3;
+  --code-ink: #1b2230;
+  --code-inline-bg: #eaeff7;
+  --code-inline-ink: #1e3a8a;
+
+  /* Figure mat */
+  --fig-mat: #ffffff;
+  --fig-border: #d5dce8;
+
+  /* Terminal bar */
+  --term-bg: #121824;
+  --term-border: #263042;
+  --term-ink: #e5eaf4;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(20, 25, 35, 0.04);
+  --shadow-sm: 0 2px 8px rgba(20, 25, 35, 0.05), 0 1px 2px rgba(20, 25, 35, 0.03);
+  --shadow-md: 0 10px 30px rgba(20, 25, 35, 0.08), 0 2px 6px rgba(20, 25, 35, 0.04);
+  --shadow-lg: 0 24px 64px rgba(20, 25, 35, 0.16);
+
+  /* Typography */
+  --serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif;
+  --sans: 'DM Sans', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --mono: 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace;
+  --display: var(--serif);
+
+  /* Dimensions */
+  --masthead-h: 60px;
+  --container-max: 1240px;
+  --reader-max: 1360px;
+  --prose-max: 720px;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+
+  /* Syntax highlight */
+  --hl-comment: #6e7a90;
+  --hl-keyword: #9d174d;
+  --hl-string: #047857;
+  --hl-number: #b45309;
+  --hl-title: #1d4ed8;
+  --hl-builtin: #6d28d9;
+  --hl-meta: #7c5c1f;
+  --hl-attr: #1e40af;
+
+  /* Aliases */
+  --paper: var(--bg);
+  --white: var(--surface);
+  --surface2: var(--surface-subtle);
+  --text: var(--ink);
+  --line: var(--rule);
+  --cyan: var(--accent);
+  --clay: var(--accent-warm);
+  --green: var(--accent-ok);
+  --pale: var(--accent-ok-soft);
+  --lab-bg: var(--bg);
+  --lab-surface: var(--surface);
+  --lab-raised: var(--surface-subtle);
+  --lab-text: var(--ink);
+  --lab-muted: var(--muted);
+  --lab-line: var(--rule);
+  --lab-cyan: var(--accent);
+  --lab-lime: var(--accent-ok);
+  --lab-orange: var(--accent-warm);
+
+  color-scheme: light;
+}
+
+html[data-theme="dark"] {
+  --bg: #0d1117;
+  --surface: #151b23;
+  --surface-subtle: #1c2430;
+  --surface-tint: #232d3b;
+  --ink: #eaeef5;
+  --ink-soft: #cfd7e3;
+  --muted: #93a0b4;
+  --muted-soft: #6e7b8f;
+  --rule: #283344;
+  --rule-strong: #39465c;
+
+  --accent: #60a5fa;
+  --accent-hover: #93c5fd;
+  --accent-soft: rgba(96, 165, 250, 0.13);
+  --accent-border: rgba(96, 165, 250, 0.36);
+  --accent-ink: #0a1220;
+
+  --accent-warm: #fbbf24;
+  --accent-warm-soft: rgba(251, 191, 36, 0.12);
+  --accent-warm-border: rgba(251, 191, 36, 0.36);
+
+  --accent-ok: #34d399;
+  --accent-ok-soft: rgba(52, 211, 153, 0.13);
+  --accent-ok-border: rgba(52, 211, 153, 0.35);
+
+  --accent-plum: #a78bfa;
+  --accent-plum-soft: rgba(167, 139, 250, 0.14);
+  --accent-plum-border: rgba(167, 139, 250, 0.36);
+
+  --code-bg: #11161f;
+  --code-head: #18202c;
+  --code-ink: #dce3ee;
+  --code-inline-bg: #1b2432;
+  --code-inline-ink: #93c5fd;
+
+  --fig-mat: #ffffff;
+  --fig-border: #39465c;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.36);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.68);
+
+  --hl-comment: #6e7b8f;
+  --hl-keyword: #f472b6;
+  --hl-string: #34d399;
+  --hl-number: #fbbf24;
+  --hl-title: #60a5fa;
+  --hl-builtin: #a78bfa;
+  --hl-meta: #fbbf24;
+  --hl-attr: #93c5fd;
+
+  color-scheme: dark;
+}

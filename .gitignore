@@ -193,3 +193,9 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Interactive learning site build outputs
+learning-site/node_modules/
+learning-site/dist/
+learning-site/src/content.json
+learning-site/public/source/
